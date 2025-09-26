@@ -1,0 +1,38 @@
+PATIENT: 32-year-old male
+CHIEF COMPLAINT: Severe abdominal pain and vomiting
+HISTORY OF PRESENT ILLNESS: Patient presents with severe epigastric pain that started 6 hours ago. Pain is constant, sharp, and radiates to the back. Associated with multiple episodes of vomiting. Pain is worse with eating and slightly relieved by leaning forward.
+
+PAST MEDICAL HISTORY: None significant
+MEDICATIONS: None
+SOCIAL HISTORY: Occasional alcohol use (2-3 drinks per week), no smoking
+
+PHYSICAL EXAMINATION:
+- Vital signs: T 100.2°F, BP 130/85, HR 105, RR 22, O2 sat 98%
+- General: Appears uncomfortable, holding abdomen
+- Cardiovascular: Tachycardic, regular rhythm
+- Pulmonary: Clear to auscultation
+- Abdomen: Severe epigastric tenderness, guarding, no rebound
+- Murphy's sign: Negative
+
+DIAGNOSTIC STUDIES:
+- CBC: WBC 12.8, Hgb 14.2, Hct 42.1
+- BMP: Glucose 95, BUN 18, Creatinine 0.9
+- Lipase: 450 U/L (elevated, normal <60)
+- Amylase: 320 U/L (elevated, normal <100)
+- Liver function tests: Normal
+- Abdominal CT: Pancreatic edema and peripancreatic fluid
+
+ASSESSMENT AND PLAN:
+1. Acute pancreatitis
+2. Rule out gallstone pancreatitis
+
+TREATMENT:
+- NPO (nothing by mouth)
+- IV fluids: Lactated Ringer's 150mL/hr
+- Morphine 2mg IV q4h for pain
+- Ondansetron 4mg IV q8h for nausea
+- Pantoprazole 40mg IV daily
+- Serial lipase levels
+- Gastroenterology consultation
+- Pain management consultation
+

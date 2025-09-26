@@ -1,0 +1,37 @@
+PATIENT: 45-year-old male
+CHIEF COMPLAINT: Chest pain and shortness of breath
+HISTORY OF PRESENT ILLNESS: Patient presents with acute onset chest pain that started 2 hours ago while at rest. Pain is described as crushing, substernal, radiating to left arm. Associated with diaphoresis, nausea, and shortness of breath. No relief with rest or nitroglycerin.
+
+PAST MEDICAL HISTORY: Hypertension, Type 2 diabetes mellitus, hyperlipidemia
+MEDICATIONS: Metformin 1000mg BID, Lisinopril 10mg daily, Atorvastatin 20mg daily
+SOCIAL HISTORY: Former smoker (quit 5 years ago), occasional alcohol use
+
+PHYSICAL EXAMINATION:
+- Vital signs: BP 160/95, HR 110, RR 24, O2 sat 92% on room air
+- General: Anxious, diaphoretic
+- Cardiovascular: Tachycardic, no murmurs
+- Pulmonary: Bilateral rales at bases
+- Extremities: No edema
+
+DIAGNOSTIC STUDIES:
+- ECG: ST elevation in leads II, III, aVF (inferior STEMI)
+- Troponin I: 15.2 ng/mL (elevated)
+- CK-MB: 45 U/L (elevated)
+- BNP: 850 pg/mL (elevated)
+
+ASSESSMENT AND PLAN:
+1. Acute ST-elevation myocardial infarction (STEMI) - inferior wall
+2. Acute heart failure
+3. Hypertension, poorly controlled
+4. Type 2 diabetes mellitus
+
+TREATMENT:
+- Aspirin 325mg chewed
+- Clopidogrel 600mg loading dose
+- Atorvastatin 80mg
+- Metoprolol 25mg BID
+- Lisinopril increased to 20mg daily
+- Furosemide 40mg daily
+- Cardiology consultation for possible PCI
+- Continuous cardiac monitoring
+

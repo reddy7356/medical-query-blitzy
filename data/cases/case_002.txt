@@ -1,0 +1,36 @@
+PATIENT: 67-year-old female
+CHIEF COMPLAINT: Altered mental status and fever
+HISTORY OF PRESENT ILLNESS: Patient brought in by family for confusion and fever that developed over 24 hours. Patient was previously independent but now confused about time and place. Family reports decreased oral intake and weakness.
+
+PAST MEDICAL HISTORY: Alzheimer's dementia, osteoporosis, osteoarthritis
+MEDICATIONS: Donepezil 10mg daily, Calcium 600mg daily, Vitamin D 1000 IU daily
+SOCIAL HISTORY: Lives alone with home health aide, no smoking, no alcohol
+
+PHYSICAL EXAMINATION:
+- Vital signs: T 101.8°F, BP 120/80, HR 95, RR 20, O2 sat 96%
+- General: Confused, disoriented to time and place
+- Cardiovascular: Regular rate and rhythm
+- Pulmonary: Clear to auscultation
+- Neurological: GCS 13 (E4, V4, M5), no focal deficits
+- Genitourinary: Suprapubic tenderness
+
+DIAGNOSTIC STUDIES:
+- Urinalysis: Positive for nitrites, leukocyte esterase, WBC >50/hpf
+- Urine culture: Pending
+- CBC: WBC 14.2, Hgb 11.8, Hct 35.2
+- BMP: BUN 28, Creatinine 1.4, Glucose 95
+- Chest X-ray: Clear lung fields
+
+ASSESSMENT AND PLAN:
+1. Urinary tract infection with delirium
+2. Alzheimer's dementia
+3. Dehydration
+
+TREATMENT:
+- Ciprofloxacin 500mg BID x 7 days
+- IV fluids: Normal saline 1000mL over 8 hours
+- Acetaminophen 650mg Q6h for fever
+- Reorientation techniques
+- Fall precautions
+- Foley catheter for accurate I&O monitoring
+
